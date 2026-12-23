@@ -10,7 +10,7 @@ A valid signed visual statement for one interaction must not become evidence for
 
 ## Proposed change
 
-Retain the existing visual signing and appraisal boundary. Add opt-in conformance fixtures for the versioned composition profile proposed in the [umbrella RFC](https://github.com/ketanbj/open-modality-trust/blob/research/context-bound-handoff-20261208/docs/rfc-context-bound-handoff.md). The verifier issues and stores the exact challenge with a unique modality nonce, shared interaction identifier and profile digest; the visual proof must bind the entire challenge. If the current signed envelope cannot carry the new fields, introduce an explicit version rather than stripping unknown fields. Keep the QR transport and single-modality profile compatible.
+Retain the existing visual signing and appraisal boundary. Add opt-in conformance fixtures for the versioned composition profile proposed in the [umbrella RFC](https://github.com/armoriq0/open-modality-trust/blob/main/docs/rfc-context-bound-handoff.md). The verifier issues and stores the exact challenge with a unique modality nonce, shared interaction identifier and profile digest; the visual proof must bind the entire challenge. If the current signed envelope cannot carry the new fields, introduce an explicit version rather than stripping unknown fields. Keep the QR transport and single-modality profile compatible.
 
 A visual response is admissible only when its signature, statement digest, action, audience, interaction and freshness match the expected visual challenge. Never accept an agent-supplied replacement challenge as authoritative. Keep owner grants outside the observation and return only the existing visual guarantees.
 
